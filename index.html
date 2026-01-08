@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>地学数据三维可视化系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>地学数据三维可视化系统</h1>
+    <div id="control-panel">
+        <div>
+            <label>地形 TIFF: <input type="file" id="terrain-file" accept=".tif,.tiff"></label>
+            <button id="show-terrain">显示地形</button>
+        </div>
+        <div style="margin-top:6px;">
+            <label>SEGY 文件: <input type="file" id="segy-file" accept=".sgy,.segy"></label>
+            <button id="show-segy">显示SEGY数据</button>
+        </div>
+    </div>
+    <div id="canvas-container"></div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
